@@ -1,4 +1,8 @@
 "Contenido inicial" 
 "Nuevo cambio" 
 "Cambio en feature-x" 
+<<<<<<< HEAD
 "Conflicto B" 
+=======
+"Conflicto A" 
+>>>>>>> conflicto
