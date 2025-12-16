@@ -1,3 +1,4 @@
 "Contenido inicial" 
 "Nuevo cambio" 
 "Cambio en feature-x" 
+"Conflicto A" 
